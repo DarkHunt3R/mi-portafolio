@@ -78,8 +78,8 @@ li:nth-child(2){
     color: red;
 }
 
-@media (max-width: 768px){
-
+@media (max-width: 768px{
+    /*Estos estilos solo aplican en pantallas de 768px o menos(tablets/móviles)*/
     body{
         font-size: 14px;
     }
